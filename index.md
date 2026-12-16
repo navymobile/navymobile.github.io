@@ -1,5 +1,5 @@
 # Apps
 
-- [SimpleMemo](./apps/simplememo/)
+- [Mame LR](./apps/mame-lr/)
 - [dot](./apps/dot/)
 - [レシピアプリ](./apps/recipe/)
